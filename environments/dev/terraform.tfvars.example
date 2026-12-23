@@ -1,0 +1,3 @@
+workload    = "vm"
+environment = "dev"
+location    = "eastus2"
