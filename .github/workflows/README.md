@@ -1,6 +1,19 @@
 # `.github/workflows/`
 
-Part of **[azure-caf-vm-landing-zone](https://github.com/raviniit68440/azure-caf-vm-landing-zone)**.
+> **Repository:** [azure-caf-vm-landing-zone](https://github.com/raviniit68440/azure-caf-vm-landing-zone)
 
-## Files
-- `infra-cicd.yml`
+## Overview
+GitHub Actions workflows for Terraform fmt/validate, tfsec IaC SAST, and OIDC deployments.
+
+## Contents
+
+### Files
+- **`infra-cicd.yml`**: Configuration/definition file in `.github/workflows/`.
+
+### Subdirectories
+_None_
+
+## Standards & Best Practices
+- **CAF Naming**: Follows `<resource_type>-<workload>-<env>-eus2-001`.
+- **Security**: Validated via `tfsec` and `terraform validate` in CI/CD.
+- **Multi-Environment**: Isolated state and environment-specific SKUs across `dev`, `staging`, and `prod`.
